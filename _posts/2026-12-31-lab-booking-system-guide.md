@@ -17,6 +17,8 @@ other labs, for some of the devices.
 
 - Login to the system will be made from the lab website, through the
   “Booking calendar” page.
+- The username is your first name, no capital letter is needed.
+- On your first login click “forgot or change password?”. You will receive a verification code by email. Use the code to set your password. You can change it later if needed. 
 
 ![Screenshot of the booking system]({{ "/images/booking-guide-1.png" | relative_url }})
 
