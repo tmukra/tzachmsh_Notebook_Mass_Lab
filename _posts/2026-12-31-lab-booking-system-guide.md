@@ -28,7 +28,7 @@ other labs, for some of the devices.
 
 - Monthly and weekly calendars are available for your convenience
   **(see images below)**. The weekly calendar is
-  recommended for booking sessions in the passing few weeks.
+  recommended for booking sessions in the coming few weeks.
 
 - It will not let you to book a session if it will overlap with an
   existing one.
