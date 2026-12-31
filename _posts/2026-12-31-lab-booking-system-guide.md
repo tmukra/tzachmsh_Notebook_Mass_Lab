@@ -1,0 +1,58 @@
+---
+layout: post
+title: "Quick guide about the lab booking system"
+date: 2026-12-31
+---
+
+## Link to the calendar
+
+<https://cbp-lab.marsci.haifa.ac.il/booking-calendar>
+
+## About the system
+
+The purpose of the booking system is to organize the use on each device,
+so each student will know when he can or cannot use each device, helping
+to plan your work schedule. It will also be opened for students from
+other labs, for some of the devices.
+
+- Login to the system will be made from the lab website, through the
+  “Booking calendar” page.
+
+![Screenshot of the booking system]({{ "/images/booking-guide-1.png" | relative_url }})
+
+- At the next page, after login, click on the device you want to book a
+  session to (it might take few seconds to load). The booking calendar
+  will appear.
+
+## Few notes about the calendar
+
+- Monthly and weekly calendars are available for your convenience
+  **(see images below)**. The weekly calendar is
+  recommended for booking sessions in the passing few weeks.
+
+- It will not let you to book a session if it will overlap with an
+  existing one.
+
+- Booking can be fully edited or canceled before they start. After the
+  start, only their ending time can be edited.
+
+- In the “Existing bookings…” section at the bottom, you can view the
+  past, active, and upcoming bookings.
+
+- You will also see all of the booking for the selected day (monthly
+  view) or week (weekly view) below the calendar.
+
+- For the devices that their using is more likely to be reserved for
+  more than a day in a row (corals CPUs and incubators), a “work
+  finished” check box will appear in the “Existing bookings” section.
+  Please check this box upon finishing your work **earlier than
+  planned**.
+
+  - Checking this box will update the “end time” of your booking to the
+    time you checked it. It will prevent leaving a booked device without
+    use. You can also change the ending time manually, but this way is
+    easier.
+
+![Screenshot of the booking system]({{ "/images/booking-guide-2.png" | relative_url }})
+
+![Screenshot of the booking system]({{ "/images/booking-guide-3.png" | relative_url }})
